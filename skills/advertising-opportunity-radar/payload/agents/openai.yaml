@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "保标·广告商机雷达"
+display_name_en: "Advertising Opportunity Radar"
+short_description: "发现广告策划、创意制作、媒体投放与代理服务采购"
+description: "检索广告策划、创意设计制作、媒体发布投放、品牌宣传及代理运营采购线索。默认全国近30天查看接口第1页、每页10条；先做快速列表，按需深度核验；分析默认近6个月且最多5页有限样本。"
+default_prompt: "使用 $advertising-opportunity-radar 检索广告服务采购，默认全国近30天查看接口第1页、每页10条，区分广告服务、媒体资源交易、标识标牌和印刷采购。"
+examples_zh:
+  - "查全国近30天广告策划、创意制作和媒体投放采购，先看第1页。"
+  - "找江苏品牌推广和广告代理服务项目，区分广告服务与标识、印刷采购。"
+  - "分析近6个月广告服务采购的地区和服务类型，说明样本范围及限制。"
+examples_en:
+  - "Find nationwide advertising strategy, creative production, and media-placement procurements from the past 30 days, starting with page one."
+  - "Search for brand-promotion and advertising-agency services in Jiangsu, separating them from signage and printing procurements."
+  - "Analyze six months of advertising-service procurement by region and service type, and disclose sample limits."
+interface:
+  display_name: "保标·广告商机雷达"
+  short_description: "发现广告策划、创意制作、媒体投放与代理服务采购"
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: "使用 $advertising-opportunity-radar 检索广告服务采购线索。"
